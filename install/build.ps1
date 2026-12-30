@@ -8,7 +8,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 
-$signtool = "C:\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x64\signtool.exe"
+$signtool = "C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe"
 $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
 $exePath = Join-Path $PSScriptRoot "..\bin\Release\Herring.exe"
 $issPath = Join-Path $PSScriptRoot "herring.iss"
